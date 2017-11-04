@@ -1,0 +1,1 @@
+In this section we will show how to set up a miner and start mining IRON.
